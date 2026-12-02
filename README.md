@@ -13,6 +13,8 @@ Commit](https://img.shields.io/github/last-commit/gklorfine/ggfourfold)](https:/
 
 # ggfourfold <img src="man/figures/logo.png" align="right" height="200px" /><br><sub>Fourfold Displays for ‘ggplot2’</sub>
 
+*Version 0.2.0, built 2026-12-01*
+
 A **ggplot2** extension that provides a geom and theme for creating
 fourfold displays. Inspired by the `fourfold` SAS macro (Friendly, 2000)
 and **vcd** R package (Meyer et al., 2026).

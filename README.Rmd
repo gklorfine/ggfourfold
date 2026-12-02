@@ -33,6 +33,8 @@ dev_version <- read.dcf("DESCRIPTION", fields = "Version")[1, 1]
 
 # ggfourfold <img src="man/figures/logo.png" align="right" height="200px" /><br><sub>Fourfold Displays for 'ggplot2'</sub>
 
+*Version `r packageVersion("ggfourfold")`, built `r format(Sys.Date())`*
+
 A **ggplot2** extension that provides a geom and theme for creating fourfold displays. Inspired by the `fourfold` SAS macro [@vcd:Friendly:2000] and **vcd** R package [@vcd:package].
 
 ## Installation
